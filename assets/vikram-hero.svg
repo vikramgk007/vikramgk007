@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100D18"/><stop offset=".55" stop-color="#241326"/><stop offset="1" stop-color="#4A1B34"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0B8CC"/><stop offset="1" stop-color="#B84D78"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#F0B8CC" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/><rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+<circle cx="1030" cy="160" r="190" fill="#B84D78" opacity=".10"/><circle cx="1030" cy="160" r="130" fill="none" stroke="#E6A6BE" stroke-opacity=".25" stroke-width="1.5"/><circle cx="1030" cy="160" r="95" fill="none" stroke="#E6A6BE" stroke-opacity=".18" stroke-width="1.5"/>
+<g transform="translate(925 58)" fill="none" stroke="url(#pink)" stroke-width="2.4" opacity=".9"><path d="M0 35L45 10L90 35L90 85L45 110L0 85Z"/><path d="M45 10V60L90 85M45 60L0 85"/><path d="M45 60L90 35M45 60L0 35"/><circle cx="45" cy="60" r="8" fill="#E6A6BE" stroke="none"/></g>
+<text x="70" y="83" fill="#E6A6BE" font-family="Segoe UI,Arial" font-size="15" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING · DIGITAL PLATFORMS</text>
+<text x="66" y="155" fill="#FFF4F7" font-family="Segoe UI,Arial" font-size="53" font-weight="700">Vikram Kamalakannan</text>
+<text x="70" y="201" fill="#E8D5DE" font-family="Segoe UI,Arial" font-size="22">Senior Tech Lead  /  Full-Stack Developer</text>
+<text x="70" y="250" fill="#CBAFBD" font-family="Segoe UI,Arial" font-size="17">Building practical digital experiences, platforms &amp; solutions.</text>
+<rect x="70" y="282" width="190" height="4" rx="2" fill="url(#pink)"/>
+<text x="1125" y="312" text-anchor="end" fill="#D6BFC9" font-family="Segoe UI,Arial" font-size="13" letter-spacing="3">OTTAWA · CANADA</text>
+</svg>
